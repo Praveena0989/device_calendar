@@ -1,6 +1,7 @@
 name: device_calendar
 description: A cross platform plugin for modifying calendars on the user's device.
-version: 4.3.3
+# MightyWeek fork of 4.3.3: iOS 17+ full-access request + EKEventStore refresh after grant.
+version: 4.3.3+mw.1
 homepage: https://github.com/builttoroam/device_calendar/tree/master
 
 dependencies:
